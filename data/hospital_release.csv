@@ -1,0 +1,1201 @@
+birth_year,gender,zip,condition
+1995,F,01109,Asthma
+1998,M,01103,Diabetes
+1960,F,01136,High blood pressure
+2000,F,01129,Migraine
+1955,M,01110,High blood pressure
+2003,F,01123,Anxiety
+1993,F,01125,Asthma
+1990,F,01105,Diabetes
+1997,F,01107,Back pain
+1972,M,01123,High blood pressure
+1997,F,01135,High blood pressure
+1965,F,01121,Diabetes
+1969,M,01105,High blood pressure
+1991,M,01130,Depression
+1971,M,01138,Back pain
+1992,M,01106,Diabetes
+1962,F,01125,Back pain
+1993,F,01108,Migraine
+2004,M,01111,Allergy
+1955,F,01133,Asthma
+1995,F,01110,Anxiety
+2003,M,01132,Diabetes
+1962,F,01116,Asthma
+1960,F,01109,Allergy
+1990,M,01114,High blood pressure
+2000,M,01108,High blood pressure
+1969,F,01138,High blood pressure
+1955,F,01103,Anxiety
+1959,F,01135,Depression
+2001,M,01127,High blood pressure
+1961,M,01127,Allergy
+2001,M,01122,Asthma
+1970,F,01128,Depression
+1972,F,01104,Diabetes
+1960,M,01114,Back pain
+1958,M,01130,Migraine
+1982,F,01113,Migraine
+1968,M,01104,Diabetes
+1992,F,01133,Asthma
+1966,M,01108,High blood pressure
+1992,M,01138,Anxiety
+1971,M,01126,Depression
+1997,F,01101,Allergy
+1994,F,01133,Migraine
+1963,M,01111,Allergy
+1989,F,01136,Migraine
+1997,F,01136,Depression
+1972,F,01117,Allergy
+1971,F,01101,Anxiety
+2004,M,01136,Back pain
+1990,F,01124,Depression
+1982,F,01123,High blood pressure
+1998,M,01140,Depression
+1970,F,01112,Anxiety
+1981,F,01107,Back pain
+1957,M,01120,High blood pressure
+1969,M,01118,Asthma
+2004,M,01102,Asthma
+1971,F,01139,Back pain
+1977,F,01125,High blood pressure
+1971,F,01124,Back pain
+1959,F,01120,Migraine
+1997,F,01113,Back pain
+1997,M,01126,Diabetes
+1974,M,01130,Allergy
+1983,F,01106,Migraine
+1987,F,01116,Migraine
+1969,F,01131,Asthma
+1984,M,01132,Back pain
+1970,M,01115,Depression
+1999,F,01108,Allergy
+1963,M,01129,Back pain
+1990,M,01116,Migraine
+2004,M,01105,Migraine
+1970,F,01109,Depression
+1969,F,01127,Back pain
+1976,F,01127,Back pain
+2004,M,01131,Diabetes
+1977,F,01132,High blood pressure
+1972,M,01126,Depression
+1984,M,01138,Diabetes
+1960,F,01104,Migraine
+1979,M,01125,Migraine
+2003,F,01135,Diabetes
+1977,F,01116,High blood pressure
+1956,M,01108,High blood pressure
+1984,F,01111,Migraine
+1961,M,01126,High blood pressure
+1959,M,01139,Asthma
+1991,M,01105,Anxiety
+1955,M,01124,Allergy
+2000,M,01140,Allergy
+1984,M,01116,Asthma
+1972,M,01122,Diabetes
+1986,M,01117,Anxiety
+1972,F,01134,High blood pressure
+1960,F,01131,Allergy
+1983,M,01116,Migraine
+1997,M,01128,Anxiety
+1977,M,01115,Asthma
+2001,F,01113,High blood pressure
+2002,M,01107,High blood pressure
+1973,F,01135,Depression
+1972,F,01132,Asthma
+1955,M,01122,Depression
+1958,F,01126,Allergy
+1959,F,01137,Migraine
+1960,F,01134,Back pain
+1983,M,01137,Diabetes
+1994,M,01106,Depression
+1970,F,01127,Allergy
+1999,F,01119,Migraine
+1999,F,01128,Asthma
+1989,F,01105,Diabetes
+1965,M,01108,Allergy
+1999,M,01129,Asthma
+1993,M,01102,Asthma
+1969,F,01118,Diabetes
+2003,M,01112,Back pain
+1995,M,01122,Anxiety
+1997,M,01132,Migraine
+1997,M,01106,Anxiety
+1971,F,01135,Allergy
+1981,M,01129,Diabetes
+1968,M,01132,Asthma
+1956,M,01136,Diabetes
+1990,M,01108,Depression
+1986,M,01131,Allergy
+1970,F,01139,Depression
+1959,M,01101,Migraine
+2001,M,01110,Allergy
+1989,M,01130,Anxiety
+1967,F,01127,Diabetes
+1975,F,01132,Diabetes
+1963,M,01107,Allergy
+1955,F,01131,Migraine
+1976,M,01135,Back pain
+1975,F,01140,Asthma
+1970,F,01128,Asthma
+2003,F,01120,Diabetes
+1957,M,01124,Back pain
+1964,F,01111,Depression
+1960,F,01132,Depression
+1969,M,01101,Allergy
+1973,M,01123,Migraine
+1995,M,01113,Back pain
+1985,M,01137,Migraine
+1999,F,01137,Diabetes
+1993,M,01115,High blood pressure
+1994,F,01120,Allergy
+1957,M,01121,Back pain
+1966,M,01111,Migraine
+1985,M,01105,Depression
+2003,M,01106,Back pain
+1955,M,01117,Back pain
+1995,F,01140,Anxiety
+1994,M,01127,Asthma
+1963,F,01107,High blood pressure
+1989,M,01138,Depression
+1981,M,01118,Diabetes
+1999,F,01124,Asthma
+1998,M,01118,High blood pressure
+1962,F,01104,Anxiety
+1970,F,01136,High blood pressure
+1992,F,01139,Diabetes
+1972,F,01108,Diabetes
+1963,M,01102,Depression
+1971,F,01105,Allergy
+1983,M,01133,High blood pressure
+1994,M,01102,Diabetes
+1985,M,01105,Asthma
+1975,M,01140,Anxiety
+1979,M,01107,Asthma
+1996,M,01129,High blood pressure
+1981,M,01107,Anxiety
+1982,F,01131,Asthma
+1960,M,01109,Diabetes
+1992,M,01123,Back pain
+2001,M,01107,High blood pressure
+1964,M,01136,Anxiety
+1962,F,01139,Migraine
+1956,M,01101,Depression
+1964,F,01102,Asthma
+2002,M,01122,Depression
+1978,F,01104,Depression
+1965,M,01128,Allergy
+1993,F,01123,Back pain
+1962,M,01103,High blood pressure
+1980,M,01114,Depression
+2003,F,01132,Back pain
+1966,M,01105,Back pain
+2002,F,01121,Back pain
+1991,F,01126,Diabetes
+1975,M,01106,Back pain
+1961,F,01126,Migraine
+2002,F,01133,Asthma
+1988,F,01116,Asthma
+1964,F,01105,Depression
+2004,M,01137,Anxiety
+1995,M,01129,Migraine
+1972,F,01120,Allergy
+1983,F,01106,Back pain
+1984,F,01121,Allergy
+1987,M,01106,Depression
+1957,F,01124,Anxiety
+1973,F,01122,Asthma
+1976,M,01139,Depression
+1976,M,01126,Depression
+1993,M,01122,Depression
+1997,M,01133,Anxiety
+1956,M,01132,High blood pressure
+1969,F,01133,Diabetes
+1997,M,01110,Depression
+1966,M,01103,Back pain
+1978,M,01129,High blood pressure
+1989,M,01137,Allergy
+1984,M,01111,High blood pressure
+1993,M,01124,Asthma
+2000,F,01111,Migraine
+1983,F,01129,Anxiety
+1956,M,01116,Back pain
+1960,F,01122,Depression
+1963,M,01129,Diabetes
+1960,M,01108,Migraine
+1970,M,01140,Allergy
+1959,F,01133,High blood pressure
+2000,M,01116,Back pain
+1966,M,01105,Diabetes
+1979,M,01102,Anxiety
+1959,M,01109,Diabetes
+1977,M,01112,Depression
+1959,M,01113,Diabetes
+1967,M,01135,Allergy
+1971,M,01104,Anxiety
+1972,M,01129,Back pain
+1976,M,01106,Back pain
+1960,M,01121,Asthma
+1960,M,01139,Back pain
+1965,F,01123,Back pain
+1972,M,01124,Depression
+1956,F,01109,Asthma
+1970,F,01139,Depression
+1998,F,01137,Depression
+1988,F,01108,Diabetes
+2002,F,01117,Migraine
+2000,M,01113,Asthma
+1963,F,01121,Anxiety
+2000,M,01111,Depression
+1978,F,01116,Allergy
+1956,M,01136,Depression
+1994,M,01134,Back pain
+2004,F,01121,Asthma
+1983,F,01136,Depression
+2004,F,01134,Depression
+1974,M,01134,Migraine
+1960,F,01120,Asthma
+1987,F,01111,Anxiety
+1991,F,01137,Migraine
+1996,F,01132,Migraine
+1996,M,01130,Asthma
+1999,M,01130,High blood pressure
+1976,M,01126,Depression
+2003,M,01116,Allergy
+1962,F,01104,Migraine
+1979,M,01137,Anxiety
+1967,M,01120,Allergy
+1956,F,01114,Anxiety
+1958,M,01119,Diabetes
+1961,M,01124,Diabetes
+1980,M,01136,Migraine
+1959,M,01140,Asthma
+1963,M,01110,High blood pressure
+1993,F,01103,Depression
+2000,M,01110,Depression
+1975,M,01138,Anxiety
+1987,M,01131,Diabetes
+1978,M,01102,Allergy
+1971,F,01104,Allergy
+1965,F,01116,Diabetes
+1991,M,01121,Back pain
+1964,M,01104,Depression
+1988,M,01121,Depression
+1984,M,01140,Allergy
+1967,F,01120,Migraine
+2000,M,01123,Migraine
+1973,M,01123,Depression
+1973,M,01117,Allergy
+1968,M,01109,Asthma
+1994,F,01134,High blood pressure
+1995,M,01131,Asthma
+1998,M,01131,Allergy
+1996,M,01104,Asthma
+1996,F,01127,Depression
+1957,M,01103,Diabetes
+1974,M,01130,Allergy
+1963,F,01122,Depression
+2001,F,01122,Migraine
+1991,M,01128,Anxiety
+1960,F,01131,Anxiety
+1970,M,01118,Anxiety
+1974,M,01124,High blood pressure
+1958,F,01126,Migraine
+1999,F,01115,Depression
+1985,M,01136,Allergy
+2003,F,01134,Allergy
+1988,F,01104,High blood pressure
+1991,M,01108,High blood pressure
+2000,M,01104,Allergy
+1963,F,01136,Allergy
+1998,M,01101,High blood pressure
+1992,F,01135,Diabetes
+1959,F,01109,Back pain
+1978,F,01135,Depression
+1996,M,01134,Depression
+2001,M,01130,Back pain
+1989,M,01123,Depression
+1972,M,01140,Diabetes
+1970,F,01129,Diabetes
+1970,F,01135,High blood pressure
+2003,F,01137,Anxiety
+1991,M,01110,High blood pressure
+1981,F,01128,Allergy
+1958,M,01127,Back pain
+1964,M,01116,High blood pressure
+1974,M,01127,Depression
+1979,F,01129,Anxiety
+1960,M,01125,Diabetes
+1959,F,01131,High blood pressure
+1976,F,01131,High blood pressure
+1999,F,01136,Anxiety
+2004,M,01120,Migraine
+1978,M,01121,High blood pressure
+1978,F,01110,Diabetes
+1971,M,01110,High blood pressure
+1976,M,01136,Anxiety
+1971,F,01123,Depression
+1963,F,01134,Diabetes
+1959,F,01115,Asthma
+2000,M,01124,Diabetes
+1994,M,01102,Diabetes
+1989,M,01135,Migraine
+1956,F,01107,Depression
+1970,M,01118,Back pain
+1960,F,01115,Migraine
+1998,M,01125,Back pain
+1990,F,01132,Back pain
+1996,F,01115,High blood pressure
+1999,F,01118,Diabetes
+1966,F,01126,Asthma
+1974,M,01135,Anxiety
+1979,M,01104,Asthma
+1982,M,01121,Diabetes
+1995,F,01123,Back pain
+1982,F,01140,Migraine
+1970,F,01125,Depression
+2002,F,01101,Migraine
+1983,F,01106,Depression
+1982,M,01107,Diabetes
+1960,M,01125,Diabetes
+1973,F,01137,Depression
+1998,M,01118,Allergy
+1964,M,01120,Allergy
+1959,F,01130,Asthma
+1963,M,01122,Allergy
+1976,M,01121,High blood pressure
+1985,M,01132,High blood pressure
+1975,F,01137,High blood pressure
+1992,M,01114,Allergy
+1973,F,01120,High blood pressure
+1971,F,01129,Allergy
+1992,F,01124,Asthma
+1961,F,01137,Back pain
+2003,F,01107,Migraine
+1969,F,01129,Anxiety
+1980,F,01123,Diabetes
+1985,F,01110,Anxiety
+1974,M,01123,Allergy
+1961,F,01120,Diabetes
+2000,F,01116,Depression
+1990,M,01115,Back pain
+1995,F,01140,High blood pressure
+1983,F,01114,Migraine
+2003,F,01135,Depression
+1978,M,01132,Anxiety
+1993,F,01123,Anxiety
+1984,F,01109,Anxiety
+1962,M,01110,Back pain
+1981,M,01112,Allergy
+1995,F,01132,Migraine
+1963,F,01123,Diabetes
+1986,M,01127,Allergy
+1981,F,01106,Diabetes
+2003,F,01135,Migraine
+1965,F,01137,Asthma
+1972,F,01129,High blood pressure
+1982,F,01129,Migraine
+1977,F,01138,Anxiety
+2000,F,01114,High blood pressure
+1958,F,01121,Migraine
+1973,F,01127,Diabetes
+1972,F,01121,High blood pressure
+2003,M,01127,Back pain
+1983,M,01124,Allergy
+1986,M,01123,Asthma
+1989,M,01118,Anxiety
+1973,M,01122,Diabetes
+1957,F,01111,Allergy
+1984,M,01111,Migraine
+1960,M,01111,Diabetes
+1980,F,01107,Diabetes
+1968,F,01134,Allergy
+1955,M,01109,Allergy
+1959,F,01121,Anxiety
+1974,F,01134,Diabetes
+1994,F,01110,Back pain
+1994,F,01109,Asthma
+1992,M,01109,High blood pressure
+1972,M,01102,Migraine
+1968,M,01119,Diabetes
+1970,M,01139,Asthma
+1988,M,01137,Back pain
+1978,F,01102,Asthma
+1955,M,01133,Migraine
+1995,M,01106,Depression
+1972,F,01110,Anxiety
+1980,M,01116,Diabetes
+1970,F,01120,Depression
+1962,F,01132,Anxiety
+1988,M,01109,Migraine
+2001,M,01118,Asthma
+1971,M,01133,Anxiety
+1958,M,01111,Migraine
+2004,F,01103,Diabetes
+1970,F,01112,Diabetes
+1990,M,01116,Back pain
+2001,M,01108,Diabetes
+1966,M,01105,Allergy
+1973,M,01101,Anxiety
+1967,F,01130,Anxiety
+1992,F,01110,Diabetes
+1981,F,01122,Diabetes
+2003,F,01134,High blood pressure
+1981,F,01103,High blood pressure
+1988,F,01138,Asthma
+1987,F,01128,Depression
+1970,M,01121,Allergy
+1972,F,01110,Asthma
+1965,F,01135,Anxiety
+2004,M,01108,Asthma
+1965,F,01121,Depression
+1960,F,01120,Migraine
+1966,F,01107,Allergy
+1961,F,01109,High blood pressure
+1980,M,01105,Diabetes
+1959,F,01122,Asthma
+1957,M,01126,Allergy
+1956,M,01114,Depression
+1972,F,01119,Allergy
+1981,M,01125,Depression
+1981,F,01125,Anxiety
+1985,M,01125,Migraine
+1966,F,01118,Diabetes
+1985,F,01107,High blood pressure
+1997,F,01137,Back pain
+1977,M,01123,Diabetes
+2000,F,01137,High blood pressure
+1986,F,01106,Diabetes
+1969,M,01101,Anxiety
+1994,F,01121,Diabetes
+1956,M,01105,Anxiety
+2000,M,01120,Anxiety
+1963,M,01112,Anxiety
+1969,M,01119,Depression
+1966,F,01112,Anxiety
+1994,M,01110,Anxiety
+2002,F,01106,Anxiety
+1983,F,01123,Migraine
+1961,M,01127,Depression
+1981,M,01107,Allergy
+1991,M,01105,Diabetes
+1973,F,01122,Depression
+1979,F,01122,Allergy
+2000,M,01111,Diabetes
+1961,M,01119,Migraine
+1970,M,01110,Diabetes
+1978,M,01113,Asthma
+1956,M,01108,Migraine
+1980,M,01112,Anxiety
+1979,M,01129,Allergy
+1971,F,01110,Asthma
+1960,F,01136,Diabetes
+1979,F,01131,Migraine
+1960,F,01108,Allergy
+1966,F,01128,Asthma
+1998,M,01121,Asthma
+1960,M,01118,Allergy
+1955,M,01108,Back pain
+1964,F,01107,Asthma
+1973,M,01132,Allergy
+1957,M,01103,Back pain
+1976,M,01124,Diabetes
+1976,F,01115,Depression
+1974,M,01139,Asthma
+1967,M,01104,Depression
+1959,F,01134,Diabetes
+1966,F,01103,Allergy
+1958,M,01130,Back pain
+1995,M,01132,Allergy
+1966,M,01111,Migraine
+2002,M,01104,Depression
+1991,F,01118,Back pain
+1987,F,01112,Diabetes
+1969,M,01125,Anxiety
+1984,M,01138,Asthma
+1955,M,01120,Asthma
+1985,M,01117,Migraine
+1967,M,01121,Depression
+2001,M,01127,Back pain
+1979,F,01122,High blood pressure
+1998,M,01111,Depression
+1973,F,01122,Asthma
+1969,M,01124,Migraine
+1992,F,01138,Asthma
+1985,M,01127,Diabetes
+1964,M,01110,Anxiety
+2000,M,01112,Anxiety
+1995,F,01111,Depression
+1986,M,01126,Back pain
+1985,F,01124,Diabetes
+1975,F,01115,Anxiety
+1974,M,01111,Asthma
+1957,M,01128,Depression
+1976,M,01102,High blood pressure
+1969,F,01108,Anxiety
+2000,M,01135,Diabetes
+1993,F,01108,Back pain
+1983,M,01110,High blood pressure
+1999,M,01107,Migraine
+1994,F,01133,Asthma
+1973,F,01139,High blood pressure
+2004,M,01127,Migraine
+1965,M,01122,High blood pressure
+1955,M,01110,Asthma
+2004,F,01130,Migraine
+1971,F,01119,Anxiety
+1998,F,01101,Depression
+1997,M,01140,Migraine
+2001,F,01126,Back pain
+1984,M,01111,Asthma
+1963,F,01127,Allergy
+1991,M,01123,Diabetes
+1998,F,01127,Allergy
+1957,F,01122,Asthma
+1982,M,01125,Depression
+1990,M,01132,Depression
+1959,M,01104,High blood pressure
+1990,F,01130,Allergy
+1991,M,01108,Allergy
+2002,M,01103,Diabetes
+1960,F,01130,Anxiety
+1978,M,01136,Allergy
+2000,F,01115,Diabetes
+1976,M,01107,Diabetes
+1965,M,01140,High blood pressure
+1967,M,01113,Anxiety
+1961,M,01130,Depression
+1986,M,01138,Allergy
+1987,F,01107,Back pain
+1997,M,01127,High blood pressure
+1972,F,01109,Back pain
+1993,M,01136,High blood pressure
+1967,F,01112,Anxiety
+2000,M,01138,Back pain
+1998,M,01101,Asthma
+1956,F,01118,Depression
+1973,M,01114,Diabetes
+1977,F,01136,Back pain
+1970,M,01125,Back pain
+1998,M,01113,Allergy
+1969,F,01113,Migraine
+1983,F,01133,Asthma
+1979,M,01109,Depression
+1992,F,01103,Depression
+1975,M,01137,Anxiety
+1959,F,01134,Asthma
+1987,M,01106,Anxiety
+1969,M,01119,High blood pressure
+2003,F,01108,Anxiety
+1983,F,01103,Anxiety
+1979,M,01102,Anxiety
+1987,M,01113,Anxiety
+1987,F,01105,High blood pressure
+1997,F,01114,Back pain
+1996,M,01122,Diabetes
+1960,F,01137,High blood pressure
+1971,M,01121,Diabetes
+1979,F,01138,Diabetes
+1999,M,01120,Asthma
+1973,M,01111,High blood pressure
+1963,F,01120,Anxiety
+1955,F,01103,Diabetes
+1991,F,01120,High blood pressure
+2002,M,01133,Depression
+1965,F,01108,Depression
+1997,M,01136,Asthma
+1973,F,01138,Allergy
+1976,M,01140,Asthma
+1967,M,01138,Depression
+1991,F,01101,Anxiety
+1970,M,01109,Anxiety
+1985,M,01136,Asthma
+1966,F,01135,High blood pressure
+1971,F,01133,Diabetes
+1992,F,01136,Migraine
+1989,M,01115,Migraine
+1963,M,01124,Diabetes
+1997,F,01129,Depression
+1966,M,01103,High blood pressure
+2003,M,01115,Diabetes
+1997,M,01130,Diabetes
+1957,M,01117,Depression
+1979,F,01134,Migraine
+1979,M,01132,Allergy
+1993,F,01115,Asthma
+1987,F,01111,Anxiety
+1993,M,01122,Asthma
+1985,F,01127,Diabetes
+1970,F,01109,Diabetes
+1991,F,01134,Back pain
+1993,F,01114,Allergy
+1993,F,01127,Depression
+1992,F,01122,Allergy
+1993,M,01109,Asthma
+1956,F,01139,Asthma
+1966,F,01106,Allergy
+1997,M,01134,Back pain
+1978,F,01131,Back pain
+1977,M,01109,Migraine
+1985,M,01117,High blood pressure
+1955,F,01134,Diabetes
+1979,M,01107,Depression
+1982,M,01137,Anxiety
+1994,M,01136,Allergy
+1966,M,01120,Anxiety
+2004,F,01129,Depression
+1961,F,01111,Back pain
+1995,M,01139,Back pain
+1960,F,01139,Diabetes
+2001,M,01139,Diabetes
+2004,F,01113,Migraine
+1967,F,01140,Depression
+1998,F,01106,Migraine
+2004,F,01134,Diabetes
+2002,M,01136,Anxiety
+1977,M,01126,Diabetes
+1971,F,01133,Migraine
+1976,M,01129,Back pain
+1991,M,01130,Diabetes
+1985,F,01115,Anxiety
+1981,M,01116,Migraine
+1960,F,01131,Anxiety
+1977,F,01132,High blood pressure
+1970,F,01113,High blood pressure
+1994,F,01132,Diabetes
+2003,M,01132,Migraine
+1986,M,01115,Depression
+1958,F,01133,Anxiety
+1980,F,01134,Allergy
+1975,M,01138,Asthma
+1975,M,01116,Migraine
+1985,M,01128,High blood pressure
+1981,M,01118,Allergy
+1966,F,01118,High blood pressure
+1990,F,01110,Allergy
+1955,M,01132,Migraine
+1971,M,01107,Depression
+1958,F,01129,Anxiety
+1971,M,01123,Diabetes
+1981,F,01119,Anxiety
+1975,F,01125,Migraine
+1984,M,01140,Back pain
+1959,M,01121,Migraine
+2000,M,01124,Allergy
+1981,F,01117,Asthma
+1968,F,01131,Diabetes
+1956,M,01140,Depression
+1960,F,01119,Allergy
+1995,F,01103,Anxiety
+1975,M,01109,Depression
+1992,M,01123,Allergy
+1989,M,01124,Back pain
+1971,F,01123,Migraine
+1985,M,01101,Back pain
+1973,M,01113,Back pain
+1990,M,01125,High blood pressure
+1971,M,01119,Migraine
+1981,F,01119,Asthma
+1995,M,01113,Anxiety
+1956,F,01107,Migraine
+1972,F,01106,Depression
+1955,M,01132,Anxiety
+1984,F,01110,Diabetes
+1972,F,01113,Migraine
+1979,M,01116,Diabetes
+1967,F,01131,Back pain
+1998,F,01117,Allergy
+1995,F,01108,High blood pressure
+1995,M,01138,Asthma
+1980,M,01139,Depression
+1978,F,01140,Anxiety
+2003,F,01135,Asthma
+1963,M,01129,High blood pressure
+1956,M,01103,Allergy
+2000,M,01113,Depression
+1989,F,01105,Depression
+1983,M,01130,Diabetes
+2004,F,01140,Anxiety
+2004,M,01113,Allergy
+2004,M,01127,Anxiety
+1962,F,01112,Diabetes
+1967,F,01137,Back pain
+1997,M,01104,Anxiety
+1969,F,01132,Asthma
+1984,M,01124,Diabetes
+1994,M,01105,High blood pressure
+1988,M,01113,High blood pressure
+1988,M,01107,Anxiety
+1998,F,01112,Back pain
+1987,M,01123,Anxiety
+1990,M,01121,High blood pressure
+1991,M,01124,Allergy
+1983,F,01134,Depression
+1974,M,01102,Migraine
+1990,F,01107,Diabetes
+1984,M,01138,High blood pressure
+1969,M,01137,High blood pressure
+2001,F,01132,Asthma
+1993,M,01106,Diabetes
+2004,F,01115,Diabetes
+1995,F,01121,Depression
+1975,F,01126,Allergy
+2003,F,01128,Migraine
+1980,M,01137,Diabetes
+1990,M,01109,Depression
+1985,F,01136,High blood pressure
+1970,F,01108,Back pain
+1982,M,01139,Diabetes
+2004,M,01140,Depression
+1983,M,01110,Asthma
+1962,F,01119,Diabetes
+1976,M,01131,Diabetes
+1976,F,01135,Migraine
+1990,M,01138,Diabetes
+1971,M,01104,Allergy
+1996,M,01107,Diabetes
+1973,F,01121,Allergy
+1993,M,01136,Diabetes
+1957,M,01126,Depression
+1956,M,01116,Migraine
+1958,M,01115,Depression
+1976,M,01134,High blood pressure
+1981,M,01139,Anxiety
+1983,F,01109,Migraine
+1999,F,01137,Depression
+1975,F,01121,Depression
+2001,M,01120,Allergy
+2002,F,01107,Depression
+1966,M,01139,High blood pressure
+1993,F,01131,Depression
+1987,M,01132,Allergy
+1963,M,01101,Migraine
+1981,F,01112,Allergy
+1994,F,01128,Back pain
+2004,M,01140,Diabetes
+1988,F,01134,Back pain
+2002,F,01113,Migraine
+1983,F,01128,Migraine
+1994,M,01129,Asthma
+2001,F,01126,Back pain
+1975,F,01130,Asthma
+1971,F,01108,Allergy
+1995,F,01125,Back pain
+1957,F,01110,Depression
+2004,M,01129,Migraine
+1995,F,01140,Migraine
+1955,F,01139,Allergy
+1970,M,01129,Asthma
+1993,M,01140,High blood pressure
+1958,F,01110,Diabetes
+1997,M,01106,Diabetes
+1961,F,01130,Anxiety
+1957,M,01125,Asthma
+2003,M,01131,Depression
+1962,M,01134,High blood pressure
+1999,F,01131,Migraine
+1982,M,01109,Allergy
+1988,F,01140,High blood pressure
+2000,F,01130,Asthma
+2002,M,01103,Anxiety
+1977,F,01119,Migraine
+1959,M,01101,Asthma
+1998,F,01112,High blood pressure
+1976,F,01109,Allergy
+1964,M,01127,Diabetes
+1988,F,01114,Anxiety
+1977,M,01125,Depression
+1991,F,01120,Anxiety
+2000,M,01116,Anxiety
+1983,F,01108,Anxiety
+1957,F,01131,Depression
+1967,M,01110,Asthma
+1988,M,01125,Asthma
+1955,M,01130,Diabetes
+1961,M,01114,Anxiety
+1967,M,01129,Asthma
+1972,F,01140,Asthma
+1968,M,01110,Migraine
+1991,M,01135,Allergy
+1958,F,01125,Diabetes
+1960,M,01140,Anxiety
+1974,F,01130,Depression
+1960,M,01130,Allergy
+1969,M,01126,Depression
+1999,M,01102,Asthma
+1985,F,01119,Anxiety
+1993,M,01107,Anxiety
+1990,M,01126,Back pain
+1970,M,01125,Asthma
+1976,M,01137,Anxiety
+1989,M,01108,Allergy
+1975,M,01126,Asthma
+1993,M,01132,Diabetes
+1960,F,01110,Depression
+1983,M,01113,High blood pressure
+1998,M,01123,Asthma
+1992,F,01119,Diabetes
+1978,M,01108,Migraine
+1956,M,01125,Back pain
+1979,M,01109,High blood pressure
+1990,F,01119,Depression
+1963,M,01128,Depression
+1960,M,01140,Depression
+1984,M,01123,High blood pressure
+1966,M,01116,Migraine
+1981,F,01137,Allergy
+2000,F,01110,Migraine
+1984,F,01116,Allergy
+1995,M,01140,Diabetes
+1976,M,01133,Allergy
+1991,M,01119,Depression
+1957,M,01104,Allergy
+1992,F,01119,Allergy
+1960,M,01109,Migraine
+1972,F,01138,Depression
+1997,F,01132,Depression
+1988,F,01132,Back pain
+2004,F,01137,Anxiety
+1958,F,01130,Back pain
+1985,M,01125,Allergy
+1971,M,01129,Back pain
+1998,M,01128,Migraine
+1976,M,01130,High blood pressure
+2001,M,01112,Anxiety
+1990,F,01127,Asthma
+1988,F,01119,Migraine
+1967,F,01139,High blood pressure
+1993,F,01125,Depression
+1962,M,01105,Allergy
+1972,F,01105,Migraine
+2004,F,01117,Migraine
+1966,M,01112,Allergy
+1961,F,01129,Migraine
+1961,M,01129,Diabetes
+1986,M,01118,Depression
+1999,M,01131,Back pain
+1980,F,01101,Back pain
+1999,M,01122,Migraine
+1980,M,01106,Allergy
+2003,F,01125,High blood pressure
+1974,M,01106,Allergy
+2002,F,01138,High blood pressure
+1986,M,01135,Allergy
+1956,F,01126,Asthma
+1968,F,01138,High blood pressure
+1959,F,01131,Diabetes
+1970,F,01104,Migraine
+1961,F,01107,Asthma
+1986,F,01113,Back pain
+1976,F,01137,Depression
+1975,F,01122,Asthma
+1962,M,01136,Depression
+1983,F,01140,Back pain
+2004,F,01101,Depression
+1960,M,01131,Depression
+1968,M,01127,High blood pressure
+1966,F,01132,Asthma
+1995,F,01113,Asthma
+1988,F,01130,High blood pressure
+1972,M,01132,Depression
+1965,M,01114,Back pain
+1971,F,01104,Depression
+1965,F,01116,Allergy
+1992,M,01115,Asthma
+1975,F,01125,High blood pressure
+1959,M,01110,High blood pressure
+1994,F,01130,High blood pressure
+1995,F,01103,Diabetes
+1972,M,01111,Anxiety
+1969,F,01137,High blood pressure
+1960,F,01138,Allergy
+1984,F,01121,Back pain
+1992,F,01127,Diabetes
+1957,M,01134,Back pain
+1985,M,01116,Asthma
+1990,F,01123,Migraine
+1970,M,01111,Allergy
+1991,M,01109,Back pain
+1966,F,01125,Anxiety
+1988,F,01106,Anxiety
+2002,F,01125,Anxiety
+1984,F,01136,Asthma
+1990,M,01116,Asthma
+1996,F,01121,Anxiety
+1972,F,01105,Anxiety
+1977,F,01131,Migraine
+1983,M,01106,Asthma
+1980,F,01118,Asthma
+1999,F,01119,Back pain
+1998,M,01129,Diabetes
+1973,M,01127,Anxiety
+1996,M,01130,Migraine
+1991,M,01115,Allergy
+1978,M,01119,Allergy
+1965,F,01112,Depression
+1965,F,01129,Migraine
+1978,M,01123,Depression
+1978,M,01108,Diabetes
+1980,M,01110,Diabetes
+2002,M,01119,Depression
+1991,M,01103,Depression
+1998,M,01140,High blood pressure
+1983,F,01138,High blood pressure
+2004,M,01106,Back pain
+1967,F,01124,Back pain
+1964,M,01124,Diabetes
+1973,F,01114,Allergy
+2002,F,01128,Back pain
+1963,F,01120,Allergy
+1988,F,01101,Back pain
+1995,M,01137,Depression
+1967,M,01103,Migraine
+1992,F,01102,Diabetes
+1964,M,01127,Depression
+1986,F,01118,Allergy
+1959,M,01137,Back pain
+1971,M,01133,Diabetes
+1971,M,01130,Depression
+1977,M,01123,Diabetes
+1973,F,01112,Asthma
+1993,M,01118,Anxiety
+1961,F,01109,Migraine
+1978,F,01114,Depression
+1987,F,01127,Allergy
+1959,M,01123,Migraine
+1999,M,01112,Migraine
+1956,F,01110,High blood pressure
+1974,M,01108,Asthma
+1956,F,01107,Diabetes
+1997,F,01117,Diabetes
+1959,F,01139,High blood pressure
+1992,F,01110,Migraine
+1992,F,01133,Asthma
+1961,F,01113,Migraine
+1965,M,01124,Depression
+1983,M,01128,High blood pressure
+1987,F,01130,Asthma
+1988,F,01106,Anxiety
+1986,M,01129,High blood pressure
+1990,F,01131,Anxiety
+1966,M,01129,Asthma
+1962,F,01111,Asthma
+1978,M,01108,High blood pressure
+1982,M,01126,Anxiety
+1985,M,01110,Allergy
+1961,F,01109,Diabetes
+1961,F,01112,Back pain
+1993,F,01105,Allergy
+1984,M,01135,Anxiety
+1989,F,01125,Allergy
+1975,F,01112,Migraine
+2000,M,01125,Allergy
+2003,M,01131,Depression
+1987,M,01140,Anxiety
+2004,F,01109,Anxiety
+1977,M,01107,Back pain
+1977,F,01116,High blood pressure
+1996,M,01108,Anxiety
+1965,M,01128,Back pain
+1972,F,01121,Back pain
+1991,M,01107,High blood pressure
+1976,M,01124,Back pain
+1967,F,01119,Migraine
+1958,F,01138,Asthma
+1992,M,01128,High blood pressure
+1977,M,01128,Anxiety
+1967,M,01136,Depression
+1956,M,01114,Allergy
+1972,F,01134,High blood pressure
+1978,M,01128,Back pain
+1975,M,01119,Depression
+1971,F,01108,Depression
+1967,M,01136,Back pain
+1982,M,01109,Diabetes
+1971,F,01132,Diabetes
+1958,F,01127,Anxiety
+1997,F,01108,Asthma
+1988,M,01132,Asthma
+1970,M,01116,Back pain
+1968,M,01129,Back pain
+1971,M,01108,Anxiety
+1989,F,01124,Allergy
+2000,F,01104,High blood pressure
+1971,F,01135,High blood pressure
+1983,M,01106,High blood pressure
+1974,M,01127,Diabetes
+1972,M,01122,Back pain
+1961,F,01123,Back pain
+1993,M,01102,Diabetes
+1996,F,01126,High blood pressure
+1995,F,01111,High blood pressure
+1988,M,01121,Allergy
+1985,M,01119,High blood pressure
+1960,M,01137,High blood pressure
+1956,F,01130,High blood pressure
+1971,M,01140,Back pain
+1993,F,01137,Asthma
+1955,M,01108,High blood pressure
+2000,M,01125,Depression
+1982,F,01127,Depression
+1981,F,01140,Allergy
+1970,F,01131,Depression
+1975,M,01139,Migraine
+1959,M,01116,Allergy
+1977,F,01117,Back pain
+1974,F,01138,Depression
+1971,M,01109,Asthma
+1975,M,01108,Anxiety
+1957,M,01119,Migraine
+1994,F,01121,Allergy
+2003,F,01110,Diabetes
+1969,F,01130,Back pain
+1962,M,01130,Allergy
+1962,M,01106,High blood pressure
+1973,M,01137,High blood pressure
+1992,M,01105,High blood pressure
+2004,F,01119,Asthma
+1980,F,01102,Asthma
+1984,M,01139,Diabetes
+1976,M,01137,Depression
+1968,F,01105,Back pain
+1960,M,01106,Diabetes
+1968,F,01108,Migraine
+1986,F,01123,Asthma
+1978,M,01131,Migraine
+1991,M,01140,Depression
+1982,M,01130,High blood pressure
+1996,F,01119,Allergy
+1982,F,01109,Migraine
+1970,F,01136,Asthma
+1957,M,01107,Allergy
+1997,M,01138,Asthma
+2004,F,01112,Back pain
+1957,M,01129,Migraine
+1976,M,01107,Back pain
+1989,F,01111,Allergy
+1984,M,01140,Anxiety
+1999,F,01109,Depression
+1955,F,01114,Allergy
+1996,F,01106,Migraine
+2004,F,01108,Depression
+1964,M,01102,Allergy
+1992,M,01104,Anxiety
+1955,M,01138,Migraine
+1957,M,01115,Diabetes
+1988,F,01118,Back pain
+1985,M,01128,Diabetes
+1965,M,01129,High blood pressure
+1987,M,01109,Migraine
+2001,M,01111,High blood pressure
+1973,F,01112,High blood pressure
+1965,M,01120,High blood pressure
+1968,M,01123,Depression
+1966,M,01108,High blood pressure
+1962,M,01123,Diabetes
+2004,F,01104,Allergy
+1984,F,01136,Diabetes
+1987,M,01111,Migraine
+2000,F,01110,Anxiety
+1976,M,01101,High blood pressure
+1985,F,01118,Anxiety
+2000,M,01115,Depression
+1982,M,01102,Allergy
+1964,F,01122,Anxiety
+1980,F,01110,Diabetes
+1995,M,01126,Migraine
+2001,M,01134,Depression
+1999,M,01123,Back pain
+2004,M,01125,Depression
+1988,M,01134,Anxiety
+2003,M,01116,Migraine
+2001,M,01117,Anxiety
+1962,M,01137,Diabetes
+1984,F,01123,Migraine
+1973,M,01134,High blood pressure
+1961,M,01130,Asthma
+1964,F,01104,Back pain
+1963,M,01134,Back pain
+1992,M,01128,Allergy
+1999,F,01133,Depression
+1986,F,01114,Allergy
+1985,M,01108,Back pain
+1962,F,01134,Depression
+1962,M,01132,Diabetes
+1964,F,01120,Migraine
+1968,F,01136,Anxiety
+1959,M,01137,Allergy
+1976,F,01133,Allergy
+2003,M,01106,Back pain
+1979,F,01129,Migraine
+1996,M,01136,Asthma
+1996,F,01137,High blood pressure
+2003,F,01102,Migraine
+1968,F,01135,Anxiety
+1980,M,01128,Depression
+1981,M,01117,Asthma
+1962,F,01112,Migraine
+2004,F,01104,Anxiety
+1966,M,01107,Anxiety
+1964,F,01104,High blood pressure
+1970,M,01108,Migraine
+1958,F,01131,Diabetes
+1981,F,01116,Depression
+1974,F,01110,Anxiety
+1989,M,01136,Allergy
+1957,M,01111,Diabetes
+1958,M,01123,High blood pressure
+1992,F,01120,Asthma
+1980,M,01128,High blood pressure
+1994,M,01129,Migraine
+1970,M,01139,Anxiety
+1956,M,01101,Diabetes
+1998,M,01135,Asthma
+1996,M,01108,Anxiety
+1979,F,01108,Allergy
+1978,F,01118,Anxiety
+1967,F,01115,Allergy
+1978,F,01101,High blood pressure
+1995,M,01111,High blood pressure
+1997,F,01105,Depression
+2002,F,01134,Migraine
+1967,M,01136,Allergy
+1955,M,01127,Migraine
+1962,M,01134,Diabetes
+2001,M,01121,Diabetes
+1980,F,01115,Back pain
+1959,M,01105,Asthma
+1956,M,01117,High blood pressure
+1961,M,01134,High blood pressure
+1959,M,01138,Asthma
+1960,F,01109,Diabetes
+1983,F,01107,Diabetes
+1990,F,01140,Back pain
+1969,M,01125,Allergy
+1982,F,01130,Anxiety
+1992,F,01138,High blood pressure
+1991,M,01127,Allergy
+2001,F,01103,Diabetes
+1963,M,01120,Depression
+1964,M,01124,Diabetes
+1988,F,01133,Diabetes
+1982,F,01122,High blood pressure
+1997,M,01138,Anxiety
+1994,F,01130,Diabetes
+1986,M,01140,High blood pressure
+1970,F,01126,Depression
+1955,F,01136,Asthma
+1964,M,01103,Diabetes
+1967,M,01112,Anxiety
+1990,F,01117,Asthma
+1956,M,01114,Migraine
+1984,M,01105,Asthma
+1964,M,01124,Anxiety
+1993,F,01135,Migraine
+1964,F,01133,Allergy
+1968,F,01111,Back pain
+2003,M,01134,Allergy
+1966,M,01132,Allergy
+1972,F,01115,High blood pressure
+1983,M,01125,Depression
+1978,F,01119,Allergy

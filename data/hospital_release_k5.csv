@@ -1,0 +1,1164 @@
+birth_year,gender,zip,condition
+1995-1999,F,0110x,Asthma
+1995-1999,M,0110x,Diabetes
+1960-1964,F,0113x,High blood pressure
+2000-2004,F,0112x,Migraine
+1955-1959,M,0111x,High blood pressure
+2000-2004,F,0112x,Anxiety
+1990-1994,F,0112x,Asthma
+1990-1994,F,0110x,Diabetes
+1995-1999,F,0110x,Back pain
+1970-1974,M,0112x,High blood pressure
+1995-1999,F,0113x,High blood pressure
+1965-1969,F,0112x,Diabetes
+1965-1969,M,0110x,High blood pressure
+1990-1994,M,0113x,Depression
+1970-1974,M,0113x,Back pain
+1990-1994,M,0110x,Diabetes
+1960-1964,F,0112x,Back pain
+1990-1994,F,0110x,Migraine
+2000-2004,M,0111x,Allergy
+1955-1959,F,0113x,Asthma
+1995-1999,F,0111x,Anxiety
+2000-2004,M,0113x,Diabetes
+1960-1964,F,0111x,Asthma
+1960-1964,F,0110x,Allergy
+1990-1994,M,0111x,High blood pressure
+2000-2004,M,0110x,High blood pressure
+1965-1969,F,0113x,High blood pressure
+1955-1959,F,0110x,Anxiety
+1955-1959,F,0113x,Depression
+2000-2004,M,0112x,High blood pressure
+1960-1964,M,0112x,Allergy
+2000-2004,M,0112x,Asthma
+1970-1974,F,0112x,Depression
+1970-1974,F,0110x,Diabetes
+1960-1964,M,0111x,Back pain
+1955-1959,M,0113x,Migraine
+1980-1984,F,0111x,Migraine
+1965-1969,M,0110x,Diabetes
+1990-1994,F,0113x,Asthma
+1965-1969,M,0110x,High blood pressure
+1990-1994,M,0113x,Anxiety
+1970-1974,M,0112x,Depression
+1995-1999,F,0110x,Allergy
+1990-1994,F,0113x,Migraine
+1960-1964,M,0111x,Allergy
+1985-1989,F,0113x,Migraine
+1995-1999,F,0113x,Depression
+1970-1974,F,0111x,Allergy
+1970-1974,F,0110x,Anxiety
+2000-2004,M,0113x,Back pain
+1990-1994,F,0112x,Depression
+1980-1984,F,0112x,High blood pressure
+1970-1974,F,0111x,Anxiety
+1980-1984,F,0110x,Back pain
+1955-1959,M,0112x,High blood pressure
+1965-1969,M,0111x,Asthma
+2000-2004,M,0110x,Asthma
+1970-1974,F,0113x,Back pain
+1975-1979,F,0112x,High blood pressure
+1970-1974,F,0112x,Back pain
+1955-1959,F,0112x,Migraine
+1995-1999,F,0111x,Back pain
+1995-1999,M,0112x,Diabetes
+1970-1974,M,0113x,Allergy
+1980-1984,F,0110x,Migraine
+1985-1989,F,0111x,Migraine
+1965-1969,F,0113x,Asthma
+1980-1984,M,0113x,Back pain
+1970-1974,M,0111x,Depression
+1995-1999,F,0110x,Allergy
+1960-1964,M,0112x,Back pain
+1990-1994,M,0111x,Migraine
+2000-2004,M,0110x,Migraine
+1970-1974,F,0110x,Depression
+1965-1969,F,0112x,Back pain
+1975-1979,F,0112x,Back pain
+2000-2004,M,0113x,Diabetes
+1975-1979,F,0113x,High blood pressure
+1970-1974,M,0112x,Depression
+1980-1984,M,0113x,Diabetes
+1960-1964,F,0110x,Migraine
+1975-1979,M,0112x,Migraine
+2000-2004,F,0113x,Diabetes
+1975-1979,F,0111x,High blood pressure
+1955-1959,M,0110x,High blood pressure
+1980-1984,F,0111x,Migraine
+1960-1964,M,0112x,High blood pressure
+1955-1959,M,0113x,Asthma
+1990-1994,M,0110x,Anxiety
+1955-1959,M,0112x,Allergy
+1980-1984,M,0111x,Asthma
+1970-1974,M,0112x,Diabetes
+1985-1989,M,0111x,Anxiety
+1970-1974,F,0113x,High blood pressure
+1960-1964,F,0113x,Allergy
+1980-1984,M,0111x,Migraine
+1995-1999,M,0112x,Anxiety
+1975-1979,M,0111x,Asthma
+2000-2004,F,0111x,High blood pressure
+2000-2004,M,0110x,High blood pressure
+1970-1974,F,0113x,Depression
+1970-1974,F,0113x,Asthma
+1955-1959,M,0112x,Depression
+1955-1959,F,0112x,Allergy
+1955-1959,F,0113x,Migraine
+1960-1964,F,0113x,Back pain
+1980-1984,M,0113x,Diabetes
+1990-1994,M,0110x,Depression
+1970-1974,F,0112x,Allergy
+1995-1999,F,0111x,Migraine
+1995-1999,F,0112x,Asthma
+1985-1989,F,0110x,Diabetes
+1965-1969,M,0110x,Allergy
+1995-1999,M,0112x,Asthma
+1990-1994,M,0110x,Asthma
+1965-1969,F,0111x,Diabetes
+2000-2004,M,0111x,Back pain
+1995-1999,M,0112x,Anxiety
+1995-1999,M,0113x,Migraine
+1995-1999,M,0110x,Anxiety
+1970-1974,F,0113x,Allergy
+1980-1984,M,0112x,Diabetes
+1965-1969,M,0113x,Asthma
+1955-1959,M,0113x,Diabetes
+1990-1994,M,0110x,Depression
+1985-1989,M,0113x,Allergy
+1970-1974,F,0113x,Depression
+1955-1959,M,0110x,Migraine
+2000-2004,M,0111x,Allergy
+1985-1989,M,0113x,Anxiety
+1965-1969,F,0112x,Diabetes
+1975-1979,F,0113x,Diabetes
+1960-1964,M,0110x,Allergy
+1955-1959,F,0113x,Migraine
+1975-1979,M,0113x,Back pain
+1970-1974,F,0112x,Asthma
+2000-2004,F,0112x,Diabetes
+1955-1959,M,0112x,Back pain
+1960-1964,F,0111x,Depression
+1960-1964,F,0113x,Depression
+1965-1969,M,0110x,Allergy
+1970-1974,M,0112x,Migraine
+1995-1999,M,0111x,Back pain
+1985-1989,M,0113x,Migraine
+1995-1999,F,0113x,Diabetes
+1990-1994,M,0111x,High blood pressure
+1990-1994,F,0112x,Allergy
+1955-1959,M,0112x,Back pain
+1965-1969,M,0111x,Migraine
+1985-1989,M,0110x,Depression
+2000-2004,M,0110x,Back pain
+1955-1959,M,0111x,Back pain
+1990-1994,M,0112x,Asthma
+1960-1964,F,0110x,High blood pressure
+1985-1989,M,0113x,Depression
+1980-1984,M,0111x,Diabetes
+1995-1999,F,0112x,Asthma
+1995-1999,M,0111x,High blood pressure
+1960-1964,F,0110x,Anxiety
+1970-1974,F,0113x,High blood pressure
+1990-1994,F,0113x,Diabetes
+1970-1974,F,0110x,Diabetes
+1960-1964,M,0110x,Depression
+1970-1974,F,0110x,Allergy
+1980-1984,M,0113x,High blood pressure
+1990-1994,M,0110x,Diabetes
+1985-1989,M,0110x,Asthma
+1975-1979,M,0110x,Asthma
+1995-1999,M,0112x,High blood pressure
+1980-1984,M,0110x,Anxiety
+1980-1984,F,0113x,Asthma
+1960-1964,M,0110x,Diabetes
+1990-1994,M,0112x,Back pain
+2000-2004,M,0110x,High blood pressure
+1960-1964,M,0113x,Anxiety
+1960-1964,F,0113x,Migraine
+1955-1959,M,0110x,Depression
+1960-1964,F,0110x,Asthma
+2000-2004,M,0112x,Depression
+1975-1979,F,0110x,Depression
+1965-1969,M,0112x,Allergy
+1990-1994,F,0112x,Back pain
+1960-1964,M,0110x,High blood pressure
+1980-1984,M,0111x,Depression
+2000-2004,F,0113x,Back pain
+1965-1969,M,0110x,Back pain
+2000-2004,F,0112x,Back pain
+1990-1994,F,0112x,Diabetes
+1975-1979,M,0110x,Back pain
+1960-1964,F,0112x,Migraine
+2000-2004,F,0113x,Asthma
+1985-1989,F,0111x,Asthma
+1960-1964,F,0110x,Depression
+2000-2004,M,0113x,Anxiety
+1995-1999,M,0112x,Migraine
+1970-1974,F,0112x,Allergy
+1980-1984,F,0110x,Back pain
+1980-1984,F,0112x,Allergy
+1985-1989,M,0110x,Depression
+1955-1959,F,0112x,Anxiety
+1970-1974,F,0112x,Asthma
+1975-1979,M,0113x,Depression
+1975-1979,M,0112x,Depression
+1990-1994,M,0112x,Depression
+1995-1999,M,0113x,Anxiety
+1955-1959,M,0113x,High blood pressure
+1965-1969,F,0113x,Diabetes
+1995-1999,M,0111x,Depression
+1965-1969,M,0110x,Back pain
+1975-1979,M,0112x,High blood pressure
+1985-1989,M,0113x,Allergy
+1980-1984,M,0111x,High blood pressure
+1990-1994,M,0112x,Asthma
+2000-2004,F,0111x,Migraine
+1980-1984,F,0112x,Anxiety
+1955-1959,M,0111x,Back pain
+1960-1964,F,0112x,Depression
+1960-1964,M,0112x,Diabetes
+1960-1964,M,0110x,Migraine
+1955-1959,F,0113x,High blood pressure
+2000-2004,M,0111x,Back pain
+1965-1969,M,0110x,Diabetes
+1975-1979,M,0110x,Anxiety
+1955-1959,M,0110x,Diabetes
+1975-1979,M,0111x,Depression
+1955-1959,M,0111x,Diabetes
+1965-1969,M,0113x,Allergy
+1970-1974,M,0110x,Anxiety
+1970-1974,M,0112x,Back pain
+1975-1979,M,0110x,Back pain
+1960-1964,M,0112x,Asthma
+1960-1964,M,0113x,Back pain
+1965-1969,F,0112x,Back pain
+1970-1974,M,0112x,Depression
+1955-1959,F,0110x,Asthma
+1970-1974,F,0113x,Depression
+1995-1999,F,0113x,Depression
+1985-1989,F,0110x,Diabetes
+2000-2004,F,0111x,Migraine
+2000-2004,M,0111x,Asthma
+1960-1964,F,0112x,Anxiety
+2000-2004,M,0111x,Depression
+1975-1979,F,0111x,Allergy
+1955-1959,M,0113x,Depression
+1990-1994,M,0113x,Back pain
+2000-2004,F,0112x,Asthma
+1980-1984,F,0113x,Depression
+2000-2004,F,0113x,Depression
+1970-1974,M,0113x,Migraine
+1960-1964,F,0112x,Asthma
+1985-1989,F,0111x,Anxiety
+1990-1994,F,0113x,Migraine
+1995-1999,F,0113x,Migraine
+1995-1999,M,0113x,Asthma
+1995-1999,M,0113x,High blood pressure
+1975-1979,M,0112x,Depression
+2000-2004,M,0111x,Allergy
+1960-1964,F,0110x,Migraine
+1975-1979,M,0113x,Anxiety
+1965-1969,M,0112x,Allergy
+1955-1959,F,0111x,Anxiety
+1955-1959,M,0111x,Diabetes
+1960-1964,M,0112x,Diabetes
+1980-1984,M,0113x,Migraine
+1960-1964,M,0111x,High blood pressure
+1990-1994,F,0110x,Depression
+2000-2004,M,0111x,Depression
+1975-1979,M,0113x,Anxiety
+1985-1989,M,0113x,Diabetes
+1975-1979,M,0110x,Allergy
+1970-1974,F,0110x,Allergy
+1965-1969,F,0111x,Diabetes
+1990-1994,M,0112x,Back pain
+1960-1964,M,0110x,Depression
+1985-1989,M,0112x,Depression
+1965-1969,F,0112x,Migraine
+2000-2004,M,0112x,Migraine
+1970-1974,M,0112x,Depression
+1970-1974,M,0111x,Allergy
+1965-1969,M,0110x,Asthma
+1990-1994,F,0113x,High blood pressure
+1995-1999,M,0113x,Asthma
+1995-1999,M,0113x,Allergy
+1995-1999,M,0110x,Asthma
+1995-1999,F,0112x,Depression
+1955-1959,M,0110x,Diabetes
+1970-1974,M,0113x,Allergy
+1960-1964,F,0112x,Depression
+2000-2004,F,0112x,Migraine
+1990-1994,M,0112x,Anxiety
+1960-1964,F,0113x,Anxiety
+1970-1974,M,0111x,Anxiety
+1970-1974,M,0112x,High blood pressure
+1955-1959,F,0112x,Migraine
+1995-1999,F,0111x,Depression
+1985-1989,M,0113x,Allergy
+2000-2004,F,0113x,Allergy
+1985-1989,F,0110x,High blood pressure
+1990-1994,M,0110x,High blood pressure
+2000-2004,M,0110x,Allergy
+1960-1964,F,0113x,Allergy
+1995-1999,M,0110x,High blood pressure
+1990-1994,F,0113x,Diabetes
+1955-1959,F,0110x,Back pain
+1975-1979,F,0113x,Depression
+1995-1999,M,0113x,Depression
+2000-2004,M,0113x,Back pain
+1985-1989,M,0112x,Depression
+1970-1974,F,0112x,Diabetes
+1970-1974,F,0113x,High blood pressure
+2000-2004,F,0113x,Anxiety
+1990-1994,M,0111x,High blood pressure
+1980-1984,F,0112x,Allergy
+1955-1959,M,0112x,Back pain
+1960-1964,M,0111x,High blood pressure
+1970-1974,M,0112x,Depression
+1975-1979,F,0112x,Anxiety
+1960-1964,M,0112x,Diabetes
+1955-1959,F,0113x,High blood pressure
+1975-1979,F,0113x,High blood pressure
+1995-1999,F,0113x,Anxiety
+2000-2004,M,0112x,Migraine
+1975-1979,M,0112x,High blood pressure
+1975-1979,F,0111x,Diabetes
+1970-1974,M,0111x,High blood pressure
+1975-1979,M,0113x,Anxiety
+1970-1974,F,0112x,Depression
+1960-1964,F,0113x,Diabetes
+1955-1959,F,0111x,Asthma
+2000-2004,M,0112x,Diabetes
+1990-1994,M,0110x,Diabetes
+1985-1989,M,0113x,Migraine
+1955-1959,F,0110x,Depression
+1970-1974,M,0111x,Back pain
+1960-1964,F,0111x,Migraine
+1995-1999,M,0112x,Back pain
+1990-1994,F,0113x,Back pain
+1995-1999,F,0111x,High blood pressure
+1995-1999,F,0111x,Diabetes
+1965-1969,F,0112x,Asthma
+1970-1974,M,0113x,Anxiety
+1975-1979,M,0110x,Asthma
+1980-1984,M,0112x,Diabetes
+1995-1999,F,0112x,Back pain
+1970-1974,F,0112x,Depression
+2000-2004,F,0110x,Migraine
+1980-1984,F,0110x,Depression
+1980-1984,M,0110x,Diabetes
+1960-1964,M,0112x,Diabetes
+1970-1974,F,0113x,Depression
+1995-1999,M,0111x,Allergy
+1960-1964,M,0112x,Allergy
+1955-1959,F,0113x,Asthma
+1960-1964,M,0112x,Allergy
+1975-1979,M,0112x,High blood pressure
+1985-1989,M,0113x,High blood pressure
+1975-1979,F,0113x,High blood pressure
+1990-1994,M,0111x,Allergy
+1970-1974,F,0112x,High blood pressure
+1970-1974,F,0112x,Allergy
+1990-1994,F,0112x,Asthma
+1960-1964,F,0113x,Back pain
+2000-2004,F,0110x,Migraine
+1965-1969,F,0112x,Anxiety
+1980-1984,F,0112x,Diabetes
+1985-1989,F,0111x,Anxiety
+1970-1974,M,0112x,Allergy
+1960-1964,F,0112x,Diabetes
+2000-2004,F,0111x,Depression
+1990-1994,M,0111x,Back pain
+1980-1984,F,0111x,Migraine
+2000-2004,F,0113x,Depression
+1975-1979,M,0113x,Anxiety
+1990-1994,F,0112x,Anxiety
+1980-1984,F,0110x,Anxiety
+1960-1964,M,0111x,Back pain
+1980-1984,M,0111x,Allergy
+1995-1999,F,0113x,Migraine
+1960-1964,F,0112x,Diabetes
+1985-1989,M,0112x,Allergy
+1980-1984,F,0110x,Diabetes
+2000-2004,F,0113x,Migraine
+1965-1969,F,0113x,Asthma
+1970-1974,F,0112x,High blood pressure
+1980-1984,F,0112x,Migraine
+1975-1979,F,0113x,Anxiety
+2000-2004,F,0111x,High blood pressure
+1955-1959,F,0112x,Migraine
+1970-1974,F,0112x,Diabetes
+1970-1974,F,0112x,High blood pressure
+2000-2004,M,0112x,Back pain
+1980-1984,M,0112x,Allergy
+1985-1989,M,0112x,Asthma
+1985-1989,M,0111x,Anxiety
+1970-1974,M,0112x,Diabetes
+1955-1959,F,0111x,Allergy
+1980-1984,M,0111x,Migraine
+1960-1964,M,0111x,Diabetes
+1980-1984,F,0110x,Diabetes
+1965-1969,F,0113x,Allergy
+1955-1959,M,0110x,Allergy
+1955-1959,F,0112x,Anxiety
+1970-1974,F,0113x,Diabetes
+1990-1994,F,0111x,Back pain
+1990-1994,F,0110x,Asthma
+1990-1994,M,0110x,High blood pressure
+1970-1974,M,0110x,Migraine
+1965-1969,M,0111x,Diabetes
+1970-1974,M,0113x,Asthma
+1985-1989,M,0113x,Back pain
+1975-1979,F,0110x,Asthma
+1955-1959,M,0113x,Migraine
+1995-1999,M,0110x,Depression
+1970-1974,F,0111x,Anxiety
+1980-1984,M,0111x,Diabetes
+1970-1974,F,0112x,Depression
+1960-1964,F,0113x,Anxiety
+1985-1989,M,0110x,Migraine
+2000-2004,M,0111x,Asthma
+1970-1974,M,0113x,Anxiety
+1955-1959,M,0111x,Migraine
+2000-2004,F,0110x,Diabetes
+1970-1974,F,0111x,Diabetes
+1990-1994,M,0111x,Back pain
+2000-2004,M,0110x,Diabetes
+1965-1969,M,0110x,Allergy
+1970-1974,M,0110x,Anxiety
+1965-1969,F,0113x,Anxiety
+1990-1994,F,0111x,Diabetes
+1980-1984,F,0112x,Diabetes
+2000-2004,F,0113x,High blood pressure
+1980-1984,F,0110x,High blood pressure
+1985-1989,F,0113x,Asthma
+1985-1989,F,0112x,Depression
+1970-1974,M,0112x,Allergy
+1970-1974,F,0111x,Asthma
+1965-1969,F,0113x,Anxiety
+2000-2004,M,0110x,Asthma
+1965-1969,F,0112x,Depression
+1960-1964,F,0112x,Migraine
+1965-1969,F,0110x,Allergy
+1960-1964,F,0110x,High blood pressure
+1980-1984,M,0110x,Diabetes
+1955-1959,F,0112x,Asthma
+1955-1959,M,0112x,Allergy
+1955-1959,M,0111x,Depression
+1970-1974,F,0111x,Allergy
+1980-1984,M,0112x,Depression
+1980-1984,F,0112x,Anxiety
+1985-1989,M,0112x,Migraine
+1965-1969,F,0111x,Diabetes
+1985-1989,F,0110x,High blood pressure
+1995-1999,F,0113x,Back pain
+1975-1979,M,0112x,Diabetes
+2000-2004,F,0113x,High blood pressure
+1985-1989,F,0110x,Diabetes
+1965-1969,M,0110x,Anxiety
+1990-1994,F,0112x,Diabetes
+1955-1959,M,0110x,Anxiety
+2000-2004,M,0112x,Anxiety
+1960-1964,M,0111x,Anxiety
+1965-1969,M,0111x,Depression
+1965-1969,F,0111x,Anxiety
+1990-1994,M,0111x,Anxiety
+2000-2004,F,0110x,Anxiety
+1980-1984,F,0112x,Migraine
+1960-1964,M,0112x,Depression
+1980-1984,M,0110x,Allergy
+1990-1994,M,0110x,Diabetes
+1970-1974,F,0112x,Depression
+1975-1979,F,0112x,Allergy
+2000-2004,M,0111x,Diabetes
+1960-1964,M,0111x,Migraine
+1970-1974,M,0111x,Diabetes
+1975-1979,M,0111x,Asthma
+1955-1959,M,0110x,Migraine
+1980-1984,M,0111x,Anxiety
+1975-1979,M,0112x,Allergy
+1970-1974,F,0111x,Asthma
+1960-1964,F,0113x,Diabetes
+1975-1979,F,0113x,Migraine
+1960-1964,F,0110x,Allergy
+1965-1969,F,0112x,Asthma
+1995-1999,M,0112x,Asthma
+1960-1964,M,0111x,Allergy
+1955-1959,M,0110x,Back pain
+1960-1964,F,0110x,Asthma
+1970-1974,M,0113x,Allergy
+1955-1959,M,0110x,Back pain
+1975-1979,M,0112x,Diabetes
+1975-1979,F,0111x,Depression
+1970-1974,M,0113x,Asthma
+1965-1969,M,0110x,Depression
+1955-1959,F,0113x,Diabetes
+1965-1969,F,0110x,Allergy
+1955-1959,M,0113x,Back pain
+1995-1999,M,0113x,Allergy
+1965-1969,M,0111x,Migraine
+2000-2004,M,0110x,Depression
+1990-1994,F,0111x,Back pain
+1985-1989,F,0111x,Diabetes
+1965-1969,M,0112x,Anxiety
+1980-1984,M,0113x,Asthma
+1955-1959,M,0112x,Asthma
+1985-1989,M,0111x,Migraine
+1965-1969,M,0112x,Depression
+2000-2004,M,0112x,Back pain
+1975-1979,F,0112x,High blood pressure
+1995-1999,M,0111x,Depression
+1970-1974,F,0112x,Asthma
+1965-1969,M,0112x,Migraine
+1990-1994,F,0113x,Asthma
+1985-1989,M,0112x,Diabetes
+1960-1964,M,0111x,Anxiety
+2000-2004,M,0111x,Anxiety
+1995-1999,F,0111x,Depression
+1985-1989,M,0112x,Back pain
+1985-1989,F,0112x,Diabetes
+1975-1979,F,0111x,Anxiety
+1970-1974,M,0111x,Asthma
+1955-1959,M,0112x,Depression
+1975-1979,M,0110x,High blood pressure
+1965-1969,F,0110x,Anxiety
+2000-2004,M,0113x,Diabetes
+1990-1994,F,0110x,Back pain
+1980-1984,M,0111x,High blood pressure
+1995-1999,M,0110x,Migraine
+1990-1994,F,0113x,Asthma
+1970-1974,F,0113x,High blood pressure
+2000-2004,M,0112x,Migraine
+1965-1969,M,0112x,High blood pressure
+1955-1959,M,0111x,Asthma
+2000-2004,F,0113x,Migraine
+1970-1974,F,0111x,Anxiety
+1995-1999,F,0110x,Depression
+2000-2004,F,0112x,Back pain
+1980-1984,M,0111x,Asthma
+1960-1964,F,0112x,Allergy
+1990-1994,M,0112x,Diabetes
+1995-1999,F,0112x,Allergy
+1955-1959,F,0112x,Asthma
+1980-1984,M,0112x,Depression
+1990-1994,M,0113x,Depression
+1955-1959,M,0110x,High blood pressure
+1990-1994,F,0113x,Allergy
+1990-1994,M,0110x,Allergy
+2000-2004,M,0110x,Diabetes
+1960-1964,F,0113x,Anxiety
+1975-1979,M,0113x,Allergy
+2000-2004,F,0111x,Diabetes
+1975-1979,M,0110x,Diabetes
+1965-1969,M,0111x,Anxiety
+1960-1964,M,0113x,Depression
+1985-1989,M,0113x,Allergy
+1985-1989,F,0110x,Back pain
+1995-1999,M,0112x,High blood pressure
+1970-1974,F,0110x,Back pain
+1990-1994,M,0113x,High blood pressure
+1965-1969,F,0111x,Anxiety
+2000-2004,M,0113x,Back pain
+1995-1999,M,0110x,Asthma
+1955-1959,F,0111x,Depression
+1970-1974,M,0111x,Diabetes
+1975-1979,F,0113x,Back pain
+1970-1974,M,0112x,Back pain
+1995-1999,M,0111x,Allergy
+1965-1969,F,0111x,Migraine
+1980-1984,F,0113x,Asthma
+1975-1979,M,0110x,Depression
+1990-1994,F,0110x,Depression
+1975-1979,M,0113x,Anxiety
+1955-1959,F,0113x,Asthma
+1985-1989,M,0110x,Anxiety
+1965-1969,M,0111x,High blood pressure
+2000-2004,F,0110x,Anxiety
+1980-1984,F,0110x,Anxiety
+1975-1979,M,0110x,Anxiety
+1985-1989,M,0111x,Anxiety
+1985-1989,F,0110x,High blood pressure
+1995-1999,F,0111x,Back pain
+1995-1999,M,0112x,Diabetes
+1960-1964,F,0113x,High blood pressure
+1970-1974,M,0112x,Diabetes
+1975-1979,F,0113x,Diabetes
+1995-1999,M,0112x,Asthma
+1970-1974,M,0111x,High blood pressure
+1960-1964,F,0112x,Anxiety
+1955-1959,F,0110x,Diabetes
+1990-1994,F,0112x,High blood pressure
+2000-2004,M,0113x,Depression
+1965-1969,F,0110x,Depression
+1995-1999,M,0113x,Asthma
+1970-1974,F,0113x,Allergy
+1965-1969,M,0113x,Depression
+1990-1994,F,0110x,Anxiety
+1970-1974,M,0110x,Anxiety
+1985-1989,M,0113x,Asthma
+1965-1969,F,0113x,High blood pressure
+1970-1974,F,0113x,Diabetes
+1990-1994,F,0113x,Migraine
+1985-1989,M,0111x,Migraine
+1960-1964,M,0112x,Diabetes
+1995-1999,F,0112x,Depression
+1965-1969,M,0110x,High blood pressure
+2000-2004,M,0111x,Diabetes
+1995-1999,M,0113x,Diabetes
+1955-1959,M,0111x,Depression
+1975-1979,F,0113x,Migraine
+1975-1979,M,0113x,Allergy
+1990-1994,F,0111x,Asthma
+1985-1989,F,0111x,Anxiety
+1990-1994,M,0112x,Asthma
+1985-1989,F,0112x,Diabetes
+1970-1974,F,0110x,Diabetes
+1990-1994,F,0113x,Back pain
+1990-1994,F,0111x,Allergy
+1990-1994,F,0112x,Depression
+1990-1994,F,0112x,Allergy
+1990-1994,M,0110x,Asthma
+1955-1959,F,0113x,Asthma
+1965-1969,F,0110x,Allergy
+1995-1999,M,0113x,Back pain
+1975-1979,F,0113x,Back pain
+1975-1979,M,0110x,Migraine
+1985-1989,M,0111x,High blood pressure
+1955-1959,F,0113x,Diabetes
+1975-1979,M,0110x,Depression
+1980-1984,M,0113x,Anxiety
+1990-1994,M,0113x,Allergy
+1965-1969,M,0112x,Anxiety
+2000-2004,F,0112x,Depression
+1960-1964,F,0111x,Back pain
+1995-1999,M,0113x,Back pain
+1960-1964,F,0113x,Diabetes
+2000-2004,M,0113x,Diabetes
+2000-2004,F,0111x,Migraine
+1995-1999,F,0110x,Migraine
+2000-2004,F,0113x,Diabetes
+2000-2004,M,0113x,Anxiety
+1975-1979,M,0112x,Diabetes
+1970-1974,F,0113x,Migraine
+1975-1979,M,0112x,Back pain
+1990-1994,M,0113x,Diabetes
+1985-1989,F,0111x,Anxiety
+1980-1984,M,0111x,Migraine
+1960-1964,F,0113x,Anxiety
+1975-1979,F,0113x,High blood pressure
+1970-1974,F,0111x,High blood pressure
+1990-1994,F,0113x,Diabetes
+2000-2004,M,0113x,Migraine
+1985-1989,M,0111x,Depression
+1955-1959,F,0113x,Anxiety
+1980-1984,F,0113x,Allergy
+1975-1979,M,0113x,Asthma
+1975-1979,M,0111x,Migraine
+1985-1989,M,0112x,High blood pressure
+1980-1984,M,0111x,Allergy
+1965-1969,F,0111x,High blood pressure
+1990-1994,F,0111x,Allergy
+1955-1959,M,0113x,Migraine
+1970-1974,M,0110x,Depression
+1955-1959,F,0112x,Anxiety
+1970-1974,M,0112x,Diabetes
+1980-1984,F,0111x,Anxiety
+1975-1979,F,0112x,Migraine
+1955-1959,M,0112x,Migraine
+2000-2004,M,0112x,Allergy
+1980-1984,F,0111x,Asthma
+1965-1969,F,0113x,Diabetes
+1960-1964,F,0111x,Allergy
+1995-1999,F,0110x,Anxiety
+1975-1979,M,0110x,Depression
+1990-1994,M,0112x,Allergy
+1985-1989,M,0112x,Back pain
+1970-1974,F,0112x,Migraine
+1985-1989,M,0110x,Back pain
+1970-1974,M,0111x,Back pain
+1990-1994,M,0112x,High blood pressure
+1970-1974,M,0111x,Migraine
+1980-1984,F,0111x,Asthma
+1995-1999,M,0111x,Anxiety
+1955-1959,F,0110x,Migraine
+1970-1974,F,0110x,Depression
+1955-1959,M,0113x,Anxiety
+1980-1984,F,0111x,Diabetes
+1970-1974,F,0111x,Migraine
+1975-1979,M,0111x,Diabetes
+1965-1969,F,0113x,Back pain
+1995-1999,F,0111x,Allergy
+1995-1999,F,0110x,High blood pressure
+1995-1999,M,0113x,Asthma
+1980-1984,M,0113x,Depression
+2000-2004,F,0113x,Asthma
+1960-1964,M,0112x,High blood pressure
+1955-1959,M,0110x,Allergy
+2000-2004,M,0111x,Depression
+1985-1989,F,0110x,Depression
+1980-1984,M,0113x,Diabetes
+2000-2004,M,0111x,Allergy
+2000-2004,M,0112x,Anxiety
+1960-1964,F,0111x,Diabetes
+1965-1969,F,0113x,Back pain
+1995-1999,M,0110x,Anxiety
+1965-1969,F,0113x,Asthma
+1980-1984,M,0112x,Diabetes
+1990-1994,M,0110x,High blood pressure
+1985-1989,M,0111x,High blood pressure
+1985-1989,M,0110x,Anxiety
+1995-1999,F,0111x,Back pain
+1985-1989,M,0112x,Anxiety
+1990-1994,M,0112x,High blood pressure
+1990-1994,M,0112x,Allergy
+1980-1984,F,0113x,Depression
+1970-1974,M,0110x,Migraine
+1990-1994,F,0110x,Diabetes
+1980-1984,M,0113x,High blood pressure
+1965-1969,M,0113x,High blood pressure
+2000-2004,F,0113x,Asthma
+1990-1994,M,0110x,Diabetes
+2000-2004,F,0111x,Diabetes
+1995-1999,F,0112x,Depression
+1975-1979,F,0112x,Allergy
+2000-2004,F,0112x,Migraine
+1980-1984,M,0113x,Diabetes
+1990-1994,M,0110x,Depression
+1985-1989,F,0113x,High blood pressure
+1970-1974,F,0110x,Back pain
+1980-1984,M,0113x,Diabetes
+1980-1984,M,0111x,Asthma
+1960-1964,F,0111x,Diabetes
+1975-1979,M,0113x,Diabetes
+1975-1979,F,0113x,Migraine
+1990-1994,M,0113x,Diabetes
+1970-1974,M,0110x,Allergy
+1995-1999,M,0110x,Diabetes
+1970-1974,F,0112x,Allergy
+1990-1994,M,0113x,Diabetes
+1955-1959,M,0112x,Depression
+1955-1959,M,0111x,Migraine
+1955-1959,M,0111x,Depression
+1975-1979,M,0113x,High blood pressure
+1980-1984,M,0113x,Anxiety
+1980-1984,F,0110x,Migraine
+1995-1999,F,0113x,Depression
+1975-1979,F,0112x,Depression
+2000-2004,M,0112x,Allergy
+2000-2004,F,0110x,Depression
+1965-1969,M,0113x,High blood pressure
+1990-1994,F,0113x,Depression
+1985-1989,M,0113x,Allergy
+1960-1964,M,0110x,Migraine
+1980-1984,F,0111x,Allergy
+1990-1994,F,0112x,Back pain
+1985-1989,F,0113x,Back pain
+2000-2004,F,0111x,Migraine
+1980-1984,F,0112x,Migraine
+1990-1994,M,0112x,Asthma
+2000-2004,F,0112x,Back pain
+1975-1979,F,0113x,Asthma
+1970-1974,F,0110x,Allergy
+1995-1999,F,0112x,Back pain
+1955-1959,F,0111x,Depression
+2000-2004,M,0112x,Migraine
+1955-1959,F,0113x,Allergy
+1970-1974,M,0112x,Asthma
+1955-1959,F,0111x,Diabetes
+1995-1999,M,0110x,Diabetes
+1960-1964,F,0113x,Anxiety
+1955-1959,M,0112x,Asthma
+2000-2004,M,0113x,Depression
+1960-1964,M,0113x,High blood pressure
+1995-1999,F,0113x,Migraine
+1980-1984,M,0110x,Allergy
+2000-2004,F,0113x,Asthma
+2000-2004,M,0110x,Anxiety
+1975-1979,F,0111x,Migraine
+1955-1959,M,0110x,Asthma
+1995-1999,F,0111x,High blood pressure
+1975-1979,F,0110x,Allergy
+1960-1964,M,0112x,Diabetes
+1985-1989,F,0111x,Anxiety
+1975-1979,M,0112x,Depression
+1990-1994,F,0112x,Anxiety
+2000-2004,M,0111x,Anxiety
+1980-1984,F,0110x,Anxiety
+1955-1959,F,0113x,Depression
+1965-1969,M,0111x,Asthma
+1985-1989,M,0112x,Asthma
+1955-1959,M,0113x,Diabetes
+1960-1964,M,0111x,Anxiety
+1965-1969,M,0112x,Asthma
+1965-1969,M,0111x,Migraine
+1990-1994,M,0113x,Allergy
+1955-1959,F,0112x,Diabetes
+1970-1974,F,0113x,Depression
+1960-1964,M,0113x,Allergy
+1965-1969,M,0112x,Depression
+1995-1999,M,0110x,Asthma
+1985-1989,F,0111x,Anxiety
+1990-1994,M,0110x,Anxiety
+1990-1994,M,0112x,Back pain
+1970-1974,M,0112x,Asthma
+1975-1979,M,0113x,Anxiety
+1985-1989,M,0110x,Allergy
+1975-1979,M,0112x,Asthma
+1990-1994,M,0113x,Diabetes
+1960-1964,F,0111x,Depression
+1980-1984,M,0111x,High blood pressure
+1995-1999,M,0112x,Asthma
+1990-1994,F,0111x,Diabetes
+1975-1979,M,0110x,Migraine
+1955-1959,M,0112x,Back pain
+1975-1979,M,0110x,High blood pressure
+1990-1994,F,0111x,Depression
+1960-1964,M,0112x,Depression
+1980-1984,M,0112x,High blood pressure
+1965-1969,M,0111x,Migraine
+1980-1984,F,0113x,Allergy
+2000-2004,F,0111x,Migraine
+1980-1984,F,0111x,Allergy
+1975-1979,M,0113x,Allergy
+1990-1994,M,0111x,Depression
+1955-1959,M,0110x,Allergy
+1990-1994,F,0111x,Allergy
+1960-1964,M,0110x,Migraine
+1970-1974,F,0113x,Depression
+1995-1999,F,0113x,Depression
+1985-1989,F,0113x,Back pain
+2000-2004,F,0113x,Anxiety
+1955-1959,F,0113x,Back pain
+1985-1989,M,0112x,Allergy
+1970-1974,M,0112x,Back pain
+1995-1999,M,0112x,Migraine
+1975-1979,M,0113x,High blood pressure
+2000-2004,M,0111x,Anxiety
+1990-1994,F,0112x,Asthma
+1985-1989,F,0111x,Migraine
+1965-1969,F,0113x,High blood pressure
+1990-1994,F,0112x,Depression
+1960-1964,M,0110x,Allergy
+1970-1974,F,0110x,Migraine
+2000-2004,F,0111x,Migraine
+1965-1969,M,0111x,Allergy
+1960-1964,F,0112x,Migraine
+1960-1964,M,0112x,Diabetes
+1985-1989,M,0111x,Depression
+1995-1999,M,0113x,Back pain
+1980-1984,F,0110x,Back pain
+1995-1999,M,0112x,Migraine
+1980-1984,M,0110x,Allergy
+2000-2004,F,0112x,High blood pressure
+1970-1974,M,0110x,Allergy
+2000-2004,F,0113x,High blood pressure
+1985-1989,M,0113x,Allergy
+1955-1959,F,0112x,Asthma
+1965-1969,F,0113x,High blood pressure
+1955-1959,F,0113x,Diabetes
+1970-1974,F,0110x,Migraine
+1960-1964,F,0110x,Asthma
+1985-1989,F,0111x,Back pain
+1975-1979,F,0113x,Depression
+1975-1979,F,0112x,Asthma
+1960-1964,M,0113x,Depression
+2000-2004,F,0110x,Depression
+1960-1964,M,0113x,Depression
+1965-1969,M,0112x,High blood pressure
+1965-1969,F,0113x,Asthma
+1995-1999,F,0111x,Asthma
+1985-1989,F,0113x,High blood pressure
+1970-1974,M,0113x,Depression
+1965-1969,M,0111x,Back pain
+1970-1974,F,0110x,Depression
+1965-1969,F,0111x,Allergy
+1990-1994,M,0111x,Asthma
+1975-1979,F,0112x,High blood pressure
+1955-1959,M,0111x,High blood pressure
+1990-1994,F,0113x,High blood pressure
+1995-1999,F,0110x,Diabetes
+1970-1974,M,0111x,Anxiety
+1965-1969,F,0113x,High blood pressure
+1960-1964,F,0113x,Allergy
+1980-1984,F,0112x,Back pain
+1990-1994,F,0112x,Diabetes
+1955-1959,M,0113x,Back pain
+1985-1989,M,0111x,Asthma
+1990-1994,F,0112x,Migraine
+1970-1974,M,0111x,Allergy
+1990-1994,M,0110x,Back pain
+1965-1969,F,0112x,Anxiety
+1985-1989,F,0110x,Anxiety
+2000-2004,F,0112x,Anxiety
+1980-1984,F,0113x,Asthma
+1990-1994,M,0111x,Asthma
+1995-1999,F,0112x,Anxiety
+1970-1974,F,0110x,Anxiety
+1975-1979,F,0113x,Migraine
+1980-1984,M,0110x,Asthma
+1980-1984,F,0111x,Asthma
+1995-1999,F,0111x,Back pain
+1995-1999,M,0112x,Diabetes
+1970-1974,M,0112x,Anxiety
+1995-1999,M,0113x,Migraine
+1990-1994,M,0111x,Allergy
+1975-1979,M,0111x,Allergy
+1965-1969,F,0111x,Depression
+1965-1969,F,0112x,Migraine
+1975-1979,M,0112x,Depression
+1975-1979,M,0110x,Diabetes
+1980-1984,M,0111x,Diabetes
+2000-2004,M,0111x,Depression
+1990-1994,M,0110x,Depression
+1980-1984,F,0113x,High blood pressure
+2000-2004,M,0110x,Back pain
+1965-1969,F,0112x,Back pain
+1960-1964,M,0112x,Diabetes
+1970-1974,F,0111x,Allergy
+2000-2004,F,0112x,Back pain
+1960-1964,F,0112x,Allergy
+1985-1989,F,0110x,Back pain
+1995-1999,M,0113x,Depression
+1965-1969,M,0110x,Migraine
+1990-1994,F,0110x,Diabetes
+1960-1964,M,0112x,Depression
+1985-1989,F,0111x,Allergy
+1955-1959,M,0113x,Back pain
+1970-1974,M,0113x,Diabetes
+1970-1974,M,0113x,Depression
+1975-1979,M,0112x,Diabetes
+1970-1974,F,0111x,Asthma
+1990-1994,M,0111x,Anxiety
+1960-1964,F,0110x,Migraine
+1975-1979,F,0111x,Depression
+1985-1989,F,0112x,Allergy
+1955-1959,M,0112x,Migraine
+1995-1999,M,0111x,Migraine
+1955-1959,F,0111x,High blood pressure
+1970-1974,M,0110x,Asthma
+1955-1959,F,0110x,Diabetes
+1995-1999,F,0111x,Diabetes
+1955-1959,F,0113x,High blood pressure
+1990-1994,F,0111x,Migraine
+1990-1994,F,0113x,Asthma
+1960-1964,F,0111x,Migraine
+1965-1969,M,0112x,Depression
+1980-1984,M,0112x,High blood pressure
+1985-1989,F,0113x,Asthma
+1985-1989,F,0110x,Anxiety
+1985-1989,M,0112x,High blood pressure
+1990-1994,F,0113x,Anxiety
+1965-1969,M,0112x,Asthma
+1960-1964,F,0111x,Asthma
+1975-1979,M,0110x,High blood pressure
+1980-1984,M,0112x,Anxiety
+1985-1989,M,0111x,Allergy
+1960-1964,F,0110x,Diabetes
+1960-1964,F,0111x,Back pain
+1990-1994,F,0110x,Allergy
+1980-1984,M,0113x,Anxiety
+1985-1989,F,0112x,Allergy
+1975-1979,F,0111x,Migraine
+2000-2004,M,0112x,Allergy
+2000-2004,M,0113x,Depression
+2000-2004,F,0110x,Anxiety
+1975-1979,M,0110x,Back pain
+1975-1979,F,0111x,High blood pressure
+1995-1999,M,0110x,Anxiety
+1965-1969,M,0112x,Back pain
+1970-1974,F,0112x,Back pain
+1990-1994,M,0110x,High blood pressure
+1975-1979,M,0112x,Back pain
+1965-1969,F,0111x,Migraine
+1955-1959,F,0113x,Asthma
+1990-1994,M,0112x,High blood pressure
+1975-1979,M,0112x,Anxiety
+1965-1969,M,0113x,Depression
+1955-1959,M,0111x,Allergy
+1970-1974,F,0113x,High blood pressure
+1975-1979,M,0112x,Back pain
+1975-1979,M,0111x,Depression
+1970-1974,F,0110x,Depression
+1965-1969,M,0113x,Back pain
+1980-1984,M,0110x,Diabetes
+1970-1974,F,0113x,Diabetes
+1955-1959,F,0112x,Anxiety
+1995-1999,F,0110x,Asthma
+1985-1989,M,0113x,Asthma
+1970-1974,M,0111x,Back pain
+1965-1969,M,0112x,Back pain
+1970-1974,M,0110x,Anxiety
+1985-1989,F,0112x,Allergy
+2000-2004,F,0110x,High blood pressure
+1970-1974,F,0113x,High blood pressure
+1980-1984,M,0110x,High blood pressure
+1970-1974,M,0112x,Diabetes
+1970-1974,M,0112x,Back pain
+1960-1964,F,0112x,Back pain
+1990-1994,M,0110x,Diabetes
+1995-1999,F,0112x,High blood pressure
+1995-1999,F,0111x,High blood pressure
+1985-1989,M,0112x,Allergy
+1985-1989,M,0111x,High blood pressure
+1960-1964,M,0113x,High blood pressure
+1955-1959,F,0113x,High blood pressure
+1990-1994,F,0113x,Asthma
+1955-1959,M,0110x,High blood pressure
+2000-2004,M,0112x,Depression
+1980-1984,F,0112x,Depression
+1970-1974,F,0113x,Depression
+1975-1979,M,0113x,Migraine
+1955-1959,M,0111x,Allergy
+1975-1979,F,0111x,Back pain
+1970-1974,F,0113x,Depression
+1970-1974,M,0110x,Asthma
+1975-1979,M,0110x,Anxiety
+1955-1959,M,0111x,Migraine
+1990-1994,F,0112x,Allergy
+2000-2004,F,0111x,Diabetes
+1965-1969,F,0113x,Back pain
+1960-1964,M,0113x,Allergy
+1960-1964,M,0110x,High blood pressure
+1970-1974,M,0113x,High blood pressure
+1990-1994,M,0110x,High blood pressure
+2000-2004,F,0111x,Asthma
+1980-1984,F,0110x,Asthma
+1980-1984,M,0113x,Diabetes
+1975-1979,M,0113x,Depression
+1965-1969,F,0110x,Back pain
+1960-1964,M,0110x,Diabetes
+1965-1969,F,0110x,Migraine
+1985-1989,F,0112x,Asthma
+1975-1979,M,0113x,Migraine
+1980-1984,M,0113x,High blood pressure
+1995-1999,F,0111x,Allergy
+1980-1984,F,0110x,Migraine
+1970-1974,F,0113x,Asthma
+1955-1959,M,0110x,Allergy
+1995-1999,M,0113x,Asthma
+2000-2004,F,0111x,Back pain
+1955-1959,M,0112x,Migraine
+1975-1979,M,0110x,Back pain
+1985-1989,F,0111x,Allergy
+1995-1999,F,0110x,Depression
+1955-1959,F,0111x,Allergy
+1995-1999,F,0110x,Migraine
+2000-2004,F,0110x,Depression
+1960-1964,M,0110x,Allergy
+1990-1994,M,0110x,Anxiety
+1955-1959,M,0113x,Migraine
+1955-1959,M,0111x,Diabetes
+1985-1989,F,0111x,Back pain
+1985-1989,M,0112x,Diabetes
+1965-1969,M,0112x,High blood pressure
+1985-1989,M,0110x,Migraine
+2000-2004,M,0111x,High blood pressure
+1970-1974,F,0111x,High blood pressure
+1965-1969,M,0112x,High blood pressure
+1965-1969,M,0112x,Depression
+1965-1969,M,0110x,High blood pressure
+1960-1964,M,0112x,Diabetes
+2000-2004,F,0110x,Allergy
+1980-1984,F,0113x,Diabetes
+1985-1989,M,0111x,Migraine
+2000-2004,F,0111x,Anxiety
+1975-1979,M,0110x,High blood pressure
+1985-1989,F,0111x,Anxiety
+2000-2004,M,0111x,Depression
+1980-1984,M,0110x,Allergy
+1960-1964,F,0112x,Anxiety
+1980-1984,F,0111x,Diabetes
+1995-1999,M,0112x,Migraine
+2000-2004,M,0113x,Depression
+1995-1999,M,0112x,Back pain
+2000-2004,M,0112x,Depression
+1985-1989,M,0113x,Anxiety
+2000-2004,M,0111x,Migraine
+2000-2004,M,0111x,Anxiety
+1960-1964,M,0113x,Diabetes
+1980-1984,F,0112x,Migraine
+1970-1974,M,0113x,High blood pressure
+1960-1964,M,0113x,Asthma
+1960-1964,F,0110x,Back pain
+1960-1964,M,0113x,Back pain
+1990-1994,M,0112x,Allergy
+1995-1999,F,0113x,Depression
+1985-1989,F,0111x,Allergy
+1985-1989,M,0110x,Back pain
+1960-1964,F,0113x,Depression
+1960-1964,M,0113x,Diabetes
+1960-1964,F,0112x,Migraine
+1965-1969,F,0113x,Anxiety
+1955-1959,M,0113x,Allergy
+1975-1979,F,0113x,Allergy
+2000-2004,M,0110x,Back pain
+1975-1979,F,0112x,Migraine
+1995-1999,M,0113x,Asthma
+1995-1999,F,0113x,High blood pressure
+2000-2004,F,0110x,Migraine
+1965-1969,F,0113x,Anxiety
+1980-1984,M,0112x,Depression
+1980-1984,M,0111x,Asthma
+1960-1964,F,0111x,Migraine
+2000-2004,F,0110x,Anxiety
+1965-1969,M,0110x,Anxiety
+1960-1964,F,0110x,High blood pressure
+1970-1974,M,0110x,Migraine
+1955-1959,F,0113x,Diabetes
+1980-1984,F,0111x,Depression
+1970-1974,F,0111x,Anxiety
+1985-1989,M,0113x,Allergy
+1955-1959,M,0111x,Diabetes
+1955-1959,M,0112x,High blood pressure
+1990-1994,F,0112x,Asthma
+1980-1984,M,0112x,High blood pressure
+1990-1994,M,0112x,Migraine
+1970-1974,M,0113x,Anxiety
+1955-1959,M,0110x,Diabetes
+1995-1999,M,0113x,Asthma
+1995-1999,M,0110x,Anxiety
+1975-1979,F,0110x,Allergy
+1975-1979,F,0111x,Anxiety
+1965-1969,F,0111x,Allergy
+1975-1979,F,0110x,High blood pressure
+1995-1999,M,0111x,High blood pressure
+1995-1999,F,0110x,Depression
+2000-2004,F,0113x,Migraine
+1965-1969,M,0113x,Allergy
+1955-1959,M,0112x,Migraine
+1960-1964,M,0113x,Diabetes
+2000-2004,M,0112x,Diabetes
+1980-1984,F,0111x,Back pain
+1955-1959,M,0110x,Asthma
+1955-1959,M,0111x,High blood pressure
+1960-1964,M,0113x,High blood pressure
+1955-1959,M,0113x,Asthma
+1960-1964,F,0110x,Diabetes
+1980-1984,F,0110x,Diabetes
+1965-1969,M,0112x,Allergy
+1980-1984,F,0113x,Anxiety
+1990-1994,F,0113x,High blood pressure
+1990-1994,M,0112x,Allergy
+2000-2004,F,0110x,Diabetes
+1960-1964,M,0112x,Depression
+1960-1964,M,0112x,Diabetes
+1985-1989,F,0113x,Diabetes
+1980-1984,F,0112x,High blood pressure
+1995-1999,M,0113x,Anxiety
+1990-1994,F,0113x,Diabetes
+1970-1974,F,0112x,Depression
+1955-1959,F,0113x,Asthma
+1960-1964,M,0110x,Diabetes
+1965-1969,M,0111x,Anxiety
+1990-1994,F,0111x,Asthma
+1955-1959,M,0111x,Migraine
+1980-1984,M,0110x,Asthma
+1960-1964,M,0112x,Anxiety
+1990-1994,F,0113x,Migraine
+1960-1964,F,0113x,Allergy
+1965-1969,F,0111x,Back pain
+2000-2004,M,0113x,Allergy
+1965-1969,M,0113x,Allergy
+1970-1974,F,0111x,High blood pressure
+1980-1984,M,0112x,Depression
+1975-1979,F,0111x,Allergy
